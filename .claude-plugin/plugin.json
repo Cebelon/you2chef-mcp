@@ -1,0 +1,16 @@
+{
+  "name": "you2chef",
+  "displayName": "You2Chef",
+  "version": "1.0.0",
+  "description": "Connect Claude to your You2Chef cookbook, meal plan, grocery list and pantry: find recipes, plan the week, add groceries and import recipes from links or pasted text.",
+  "author": { "name": "You2Chef", "url": "https://you2chef.com" },
+  "homepage": "https://you2chef.com/agents",
+  "repository": "https://github.com/Cebelon/you2chef-mcp",
+  "keywords": ["recipes", "cooking", "meal-planning", "groceries", "pantry"],
+  "icon": "./logo.png",
+  "license": "MIT",
+  "documentationUrl": "https://you2chef.com/agents",
+  "supportUrl": "https://you2chef.com/agents",
+  "privacyPolicyUrl": "https://you2chef.com/legal/privacy",
+  "termsOfServiceUrl": "https://you2chef.com/legal/terms"
+}

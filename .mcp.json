@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "you2chef": {
+      "type": "http",
+      "url": "https://you2chef.com/api/mcp"
+    }
+  }
+}
