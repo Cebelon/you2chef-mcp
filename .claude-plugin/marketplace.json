@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "you2chef",
-      "source": "./",
+      "source": "./claude",
       "description": "Cook with your You2Chef account: plan the week, use up your pantry, import recipes from links or text, make variations, and keep your grocery list up to date.",
       "category": "productivity"
     }

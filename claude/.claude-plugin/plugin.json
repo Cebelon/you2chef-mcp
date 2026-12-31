@@ -1,7 +1,7 @@
 {
   "name": "you2chef",
   "displayName": "You2Chef",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "Cook with your You2Chef account: plan the week, use up your pantry, import recipes from links or text, make variations, and keep your grocery list up to date.",
   "author": {
     "name": "You2Chef",
@@ -16,7 +16,7 @@
     "groceries",
     "pantry"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "license": "LicenseRef-You2Chef-Source-Available",
   "documentationUrl": "https://you2chef.com/agents",
   "supportUrl": "https://you2chef.com/agents",

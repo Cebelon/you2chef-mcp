@@ -1,0 +1,55 @@
+You2Chef Source-Available License
+SPDX-License-Identifier: LicenseRef-You2Chef-Source-Available
+
+Copyright (c) 2026 Camille Zhuxuanxi Bartholdi. All rights reserved.
+
+This is a proprietary license. The files in this repository (the "Plugin") are
+published so that anyone can read and inspect them. They are not open source.
+
+1. What you may do
+
+   a. Read the Plugin, and inspect it for security, privacy or compatibility.
+   b. Install and run unmodified copies of the Plugin in an AI assistant, to
+      use the You2Chef service for yourself or within your organization.
+
+2. What directories and assistant providers may do
+
+   An operator of a plugin directory or AI assistant to which the copyright
+   holder submits the Plugin, or in which a user installs it, may copy, store,
+   scan, review, convert, display and distribute the Plugin as needed to review
+   it, list it and deliver it to users, and may run it for those users.
+
+3. What you may not do
+
+   Except as section 1 or 2 allows, you may not, without prior written
+   permission from the copyright holder:
+
+   a. copy, modify, translate, publish, distribute, sublicense or sell the
+      Plugin or any part of it;
+   b. make works based on it, or reuse its text, instructions, manifests or
+      structure in another product, plugin, skill or service;
+   c. use it to train, fine-tune or evaluate a machine learning model, or have
+      an AI system reproduce or rewrite it. An AI assistant that runs the Plugin
+      for its user under section 1 or 2 is not affected.
+
+4. Name and logo
+
+   No right to the You2Chef name, logo or other branding is granted, except to
+   show them unchanged with the Plugin as section 1 or 2 allows.
+
+5. Rights that stay
+
+   This license does not limit rights that applicable law or the terms of the
+   platform hosting this repository give you and that cannot be excluded.
+
+6. End of the license
+
+   Your rights under section 1 end if you break this license.
+
+7. No warranty
+
+   To the maximum extent permitted by law, the Plugin is provided "AS IS",
+   without warranty of any kind, express or implied, and the copyright holder is
+   not liable for any claim or damage arising from it or its use.
+
+Requests for permission: see https://you2chef.com/legal/imprint

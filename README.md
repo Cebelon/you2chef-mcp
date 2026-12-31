@@ -43,14 +43,12 @@ The plugin adds one remote MCP server, `https://you2chef.com/api/mcp`. On first 
 
 ## In this repository
 
-| Path | Used by |
+| Folder | What it is |
 |---|---|
-| `.claude-plugin/`, `.mcp.json` | Claude |
-| `plugin.json`, `mcp.json` | ChatGPT |
-| `skills/`, `assets/` | Both |
-| `server.json` | MCP registry entry |
+| [claude](claude) | The plugin for Claude |
+| [chatgpt](chatgpt) | The same plugin for ChatGPT. The upload is a ZIP of this folder's contents |
 
-The ChatGPT upload is a ZIP of `plugin.json`, `mcp.json`, `skills`, `assets` and `LICENSE`.
+The skills are identical in both folders: change them together. `server.json` is the MCP registry entry, and `.claude-plugin/marketplace.json` lets Claude install the plugin from this repository.
 
 ## Links
 
