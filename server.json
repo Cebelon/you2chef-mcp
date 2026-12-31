@@ -1,8 +1,8 @@
 {
   "name": "com.you2chef/you2chef",
   "title": "You2Chef",
-  "description": "A learn-to-cook app. Assistants with full control read and change a person's recipes, meal plan, grocery list and pantry; every change is listed and can be reverted for 30 days.",
-  "version": "1.3.1",
+  "description": "Public recipe library, plus your own recipes, meal plan, grocery list and pantry.",
+  "version": "1.4.0",
   "websiteUrl": "https://you2chef.com/agents",
   "remotes": [
     {

@@ -12,6 +12,6 @@ description: Plan meals in You2Chef and add the groceries they need. Use when th
 5. Call `plan_week` once with the meals and the missing groceries, so the whole week can be reverted as one change.
 6. Reply with a short table of days and dishes, then the groceries that were added. Say that the week can be reverted from the You2Chef activity for 30 days.
 
-If they have too few recipes, plan what fits and offer to write or import more. Do not invent recipe ids.
+If they have too few recipes, plan what fits and offer more from the public library (`search_library`). To plan one of those, read it with `get_library_recipe` and save its graph with `create_recipe` first. Do not invent recipe ids.
 
 Do not ask about health, allergies, diets or religion; assistants cannot read those settings. Follow any food wish the person states themselves.

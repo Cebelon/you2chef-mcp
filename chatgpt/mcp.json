@@ -7,7 +7,7 @@
       "extensions": {
         "com.openai": {
           "auth": {
-            "type": "oauth",
+            "type": "mixed",
             "authorizationUrl": "https://you2chef.com/oauth/authorize",
             "tokenUrl": "https://you2chef.com/api/oauth/token",
             "registrationUrl": "https://you2chef.com/api/oauth/register",
