@@ -1,28 +1,64 @@
-# You2Chef for Claude
+# You2Chef
 
-Connects Claude to your [You2Chef](https://you2chef.com) account. Claude can then find recipes in your library, plan the week's meals, add the groceries a plan needs, keep your pantry up to date, and import a recipe from a link or from text you paste.
+The [You2Chef](https://you2chef.com) plugin for Claude and ChatGPT. It connects your assistant to your cookbook, meal plan, grocery list and pantry, and teaches it the common kitchen tasks.
 
-## How it works
+You need a free You2Chef account.
 
-The plugin adds one remote MCP server, `https://you2chef.com/api/mcp`. When you first use it, Claude opens a You2Chef page where you sign in with a username and password, Google, Apple or Telegram and approve access with OAuth 2.1. There is no API key.
+## What you can ask
 
-## Data it sends
+- "Plan dinners for next week from my pantry and add the groceries they need."
+- "What can I cook tonight with what I have?"
+- "Import this recipe link into my You2Chef library."
+- "Make a version of my pizza with spelt flour."
+- "Publish my tomato soup to the You2Chef library."
 
-- Claude reads and writes your synced recipes, cookbooks, meal plan, grocery list and pantry through You2Chef's tools. It cannot reach your settings (health, diet, allergy, belief and calendar fields), friend conversations, photos or payment data.
-- Importing a recipe from a web address makes the You2Chef server fetch that page (it honours `robots.txt`). Pasted recipe text is used as is.
-- Nothing is sent to any other service. You2Chef does not use this data for advertising or profiling.
-- Every change Claude makes is listed in your You2Chef activity and can be reverted for 30 days. You can disconnect Claude in You2Chef's Settings at any time.
+## Skills
+
+| Skill | What it does |
+|---|---|
+| plan-week | Plans meals from your recipes and pantry and adds the missing groceries |
+| cook-from-pantry | Finds a dish for what you have, soonest expiry first, and keeps your lists up to date |
+| import-recipe | Saves a recipe from a link or pasted text |
+| change-recipe | Makes variations of a recipe and compares two recipes |
+| publish-recipe | Publishes a dish to the public library, only when you ask |
+
+## How it connects
+
+The plugin adds one remote MCP server, `https://you2chef.com/api/mcp`. On first use a You2Chef page opens where you sign in and approve access with OAuth 2.1. There is no API key. The plugin contains only text and configuration: no code runs on your device.
+
+## Your data
+
+- The assistant can read and change your synced recipes, cookbooks, meal plan, grocery list and pantry. It cannot reach your health, diet, allergy, belief or calendar settings, friend conversations, photos or payment data.
+- What the assistant reads is processed by its provider (Anthropic or OpenAI) under their terms. You2Chef runs on Cloudflare and Supabase, including the AI models that match recipes and foods.
+- When you import from a web address, the You2Chef server fetches that page and honours its robots.txt. Pasted text is used as it is.
+- A recipe or food you ask the assistant to publish becomes public in the You2Chef library.
+- You2Chef does not use this data for advertising or profiling.
+- Changes to your own cooking data are listed in your You2Chef activity and can be reverted for 30 days. You can disconnect an assistant at any time in You2Chef's Settings.
+
+## Install
+
+**Claude Code:** `claude plugin marketplace add Cebelon/you2chef-mcp`, then `claude plugin install you2chef@you2chef`.
+
+**Claude app:** in the plugins page choose Add, then Add marketplace, and enter `Cebelon/you2chef-mcp`.
+
+## In this repository
+
+| Path | Used by |
+|---|---|
+| `.claude-plugin/`, `.mcp.json` | Claude |
+| `plugin.json`, `mcp.json` | ChatGPT |
+| `skills/`, `assets/` | Both |
+| `server.json` | MCP registry entry |
+
+The ChatGPT upload is a ZIP of `plugin.json`, `mcp.json`, `skills`, `assets` and `LICENSE`.
 
 ## Links
 
-- Privacy policy: https://you2chef.com/legal/privacy
-- Terms: https://you2chef.com/legal/terms
-- Documentation and support: https://you2chef.com/agents
+- [Documentation and support](https://you2chef.com/agents)
+- [Privacy policy](https://you2chef.com/legal/privacy)
+- [Terms](https://you2chef.com/legal/terms)
+- Report a security problem privately through the contact on the [imprint](https://you2chef.com/legal/imprint)
 
-## What is in this repository
+## License
 
-Only the plugin: its manifest (`.claude-plugin/plugin.json`), the address of the remote MCP server (`.mcp.json`), the MCP registry entry (`server.json`) and the logo. It contains no code that runs on your device. The You2Chef app and server are not open source.
-
-## Security
-
-Report a security problem privately through the contact details on https://you2chef.com/legal/imprint.
+Proprietary, source available. You may read this plugin and install it unmodified to use You2Chef. You may not copy, change, redistribute or reuse it, or use it to train AI models. See [LICENSE](LICENSE). This is not an open source license.

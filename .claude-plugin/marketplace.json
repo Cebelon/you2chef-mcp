@@ -1,0 +1,18 @@
+{
+  "name": "you2chef",
+  "owner": {
+    "name": "You2Chef",
+    "url": "https://you2chef.com"
+  },
+  "metadata": {
+    "description": "The You2Chef cooking plugin."
+  },
+  "plugins": [
+    {
+      "name": "you2chef",
+      "source": "./",
+      "description": "Cook with your You2Chef account: plan the week, use up your pantry, import recipes from links or text, make variations, and keep your grocery list up to date.",
+      "category": "productivity"
+    }
+  ]
+}
