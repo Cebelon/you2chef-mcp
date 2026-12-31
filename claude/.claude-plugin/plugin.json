@@ -1,8 +1,8 @@
 {
   "name": "you2chef",
   "displayName": "You2Chef",
-  "version": "1.3.1",
-  "description": "Cook with your You2Chef account: plan the week, use up your pantry, import recipes from links or text, make variations, and keep your grocery list up to date.",
+  "version": "1.4.0",
+  "description": "Search the public You2Chef recipe library without an account, and cook with yours: plan the week, use up your pantry, import recipes from links or text, make variations, and keep your grocery list up to date.",
   "author": {
     "name": "You2Chef",
     "url": "https://you2chef.com"

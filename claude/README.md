@@ -2,10 +2,11 @@
 
 The [You2Chef](https://you2chef.com) plugin for Claude. It connects Claude to your cookbook, meal plan, grocery list and pantry, and teaches it the common kitchen tasks.
 
-You need a free You2Chef account.
+Searching the public recipe library needs no account. Your own recipes, plans and lists need a free You2Chef account.
 
 ## What you can ask
 
+- "Find a recipe with chickpeas."
 - "Plan dinners for next week from my pantry and add the groceries they need."
 - "What can I cook tonight with what I have?"
 - "Import this recipe link into my You2Chef library."
@@ -16,15 +17,20 @@ You need a free You2Chef account.
 
 | Skill | What it does |
 |---|---|
+| find-recipe | Finds a recipe in the public library, or shows what a food is made from and used in |
 | plan-week | Plans meals from your recipes and pantry and adds the missing groceries |
 | cook-from-pantry | Finds a dish for what you have, soonest expiry first, and keeps your lists up to date |
 | import-recipe | Saves a recipe from a link or pasted text |
 | change-recipe | Makes variations of a recipe and compares two recipes |
 | publish-recipe | Publishes a dish to the public library, only when you ask |
 
+## Food, action, food
+
+Everything in You2Chef is one chain: foods go into an action, and the action makes a new food. Flour, pizza dough and a finished pizza are all foods. That is how the assistant reads, changes and compares recipes, and why two recipes that end in the same food are variations of one dish.
+
 ## How it connects
 
-The plugin adds one remote MCP server, `https://you2chef.com/api/mcp`. On first use a You2Chef page opens where you sign in and approve access with OAuth 2.1. There is no API key. The plugin contains only text and configuration: no code runs on your device.
+The plugin adds one remote MCP server, `https://you2chef.com/api/mcp`. The library search works right away. The first time you use your own kitchen, a You2Chef page opens where you sign in and approve access with OAuth 2.1. There is no API key. The plugin contains only text and configuration: no code runs on your device.
 
 ## Your data
 
